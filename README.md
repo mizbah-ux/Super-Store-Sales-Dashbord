@@ -34,8 +34,4 @@ This dashboard serves as a business intelligence tool to identify:
 
  Screensort / Demo
   Show what the dashbord look like.
-  Example:
-
-⸻
-
-If you want, I can also create a shorter, eye-catching one-paragraph version for GitHub’s project README top section so it looks clean.
+  Example:https://github.com/mizbah-ux/Super-Store-Sales-Dashbord/blob/main/Screenshot%202025-08-11%20185421.png
