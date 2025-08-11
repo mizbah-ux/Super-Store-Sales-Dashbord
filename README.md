@@ -33,5 +33,7 @@ This dashboard serves as a business intelligence tool to identify:
 	•	Seasonal trends to optimize inventory and marketing strategies.
 
  Screensort / Demo
+ 
   Show what the dashbord look like.
+  
   Example:https://github.com/mizbah-ux/Super-Store-Sales-Dashbord/blob/main/Screenshot%202025-08-11%20185421.png
