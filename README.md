@@ -1,4 +1,4 @@
-# Super-Store-Sales-Dashbord
+# Super-Store-Sales-Dashboard
 
 📊 Super Store Sales Dashboard – Power BI Project
 
